@@ -1,6 +1,4 @@
-# Installation
-
-Using npm
+# Using npm
 
 `npm install reactive-db@latest -s`
 
@@ -28,3 +26,5 @@ try {
   else console.error( error.message )
 }
 ```
+
+You must pass in a directory to the parameters. Schemas is optional however, the call will throw an error if there are no table files in that directory.
