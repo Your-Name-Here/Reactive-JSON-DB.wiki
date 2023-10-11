@@ -51,8 +51,11 @@ These can emit 3 events. `added` `updated` and `removed`
 ```javascript
 JOHN.subscribe()
 
-JOHN.on('update', (item, resultSet)=>{
+JOHN.on('update', ( item, resultSet ) => {
   console.log('John was updated');
+})
+JOHN.on('added', ( item, resultSet ) => {
+  console.log('A new John was added');
 })
 
 // All events follow the above format
@@ -64,10 +67,10 @@ const record = records[0]
 
 record.subscribe()
 
-record.on('update', (item, resultSet)=>{
+record.on('update', ( item ) => {
   console.log('John was updated');
 })
-record.on('removed', (item, resultSet)=>{
+record.on('removed', ( item ) => {
   console.log('John was removed');
 })
 ```
